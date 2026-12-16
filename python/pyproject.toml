@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentfactory-sdk"
+version = "0.3.0"
+description = "Run an agent written outside Saros under the platform's record, cost accounting, policy and gates."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["agentfactory_sdk*"]

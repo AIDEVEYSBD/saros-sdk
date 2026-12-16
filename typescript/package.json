@@ -1,0 +1,12 @@
+{
+  "name": "@agentfactory/sdk",
+  "version": "0.3.0",
+  "description": "Run an agent written outside Saros under the platform's record, cost accounting, policy and gates.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": { ".": "./src/index.ts" },
+  "engines": { "node": ">=23.6" },
+  "files": ["src", "README.md"],
+  "license": "UNLICENSED"
+}
